@@ -93,7 +93,7 @@ class WindowManager {
             }
         }
         
-        let ignoreTodo = TodoManager.isTodoWindow(windowId)
+        let ignoreTodo = false
         
         if frontmostWindowElement.isSheet == true
             || currentWindowRect.isNull

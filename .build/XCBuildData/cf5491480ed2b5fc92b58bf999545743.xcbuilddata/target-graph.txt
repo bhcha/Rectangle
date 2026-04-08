@@ -1,0 +1,11 @@
+Target dependency graph (5 targets)
+Target 'Rectangle' in project 'Rectangle'
+➜ Explicit dependency on target 'MASShortcut' in project 'MASShortcut'
+➜ Explicit dependency on target 'Sparkle' in project 'Sparkle'
+Target 'Sparkle' in project 'Sparkle' (no dependencies)
+Target 'MASShortcut' in project 'MASShortcut'
+➜ Explicit dependency on target 'MASShortcut' in project 'MASShortcut'
+➜ Explicit dependency on target 'MASShortcut_MASShortcut' in project 'MASShortcut'
+Target 'MASShortcut' in project 'MASShortcut'
+➜ Explicit dependency on target 'MASShortcut_MASShortcut' in project 'MASShortcut'
+Target 'MASShortcut_MASShortcut' in project 'MASShortcut' (no dependencies)

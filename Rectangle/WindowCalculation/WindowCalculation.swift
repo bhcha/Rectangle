@@ -183,8 +183,6 @@ class WindowCalculationFactory {
     static let bottomCenterRightEighthCalculation = BottomCenterRightEighthCalculation()
     static let bottomRightEighthCalculation = BottomRightEighthCalculation()
     static let specifiedCalculation = SpecifiedCalculation()
-    static let leftTodoCalculation = LeftTodoCalculation()
-    static let rightTodoCalculation = RightTodoCalculation()
     static let bottomVerticalTwoThirdsCalculation = BottomVerticalTwoThirdsCalculation()
     static let topVerticalTwoThirdsCalculation = TopVerticalTwoThirdsCalculation()
     static let bottomVerticalThirdCalculation = BottomVerticalThirdCalculation()
@@ -296,8 +294,6 @@ class WindowCalculationFactory {
      .doubleWidthLeft: halfOrDoubleDimensionCalculation,
      .doubleWidthRight: halfOrDoubleDimensionCalculation,
      .specified: specifiedCalculation,
-     .leftTodo: leftTodoCalculation,
-     .rightTodo: rightTodoCalculation,
      .topVerticalThird: topVerticalThirdCalculation,
      .middleVerticalThird: middleVerticalThirdCalculation,
      .bottomVerticalThird: bottomVerticalThirdCalculation,
